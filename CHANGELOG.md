@@ -1,3 +1,4 @@
 # Changelog
 
 - 2024-06-02: reduce contract size
+- 2024-06-02: refactor contract for gas efficiency
