@@ -4,3 +4,4 @@
 - 2024-06-02: refactor contract for gas efficiency
 - 2024-06-03: add collection config
 - 2024-06-07: add batch mint support
+- 2024-06-07: add metadata generation script
