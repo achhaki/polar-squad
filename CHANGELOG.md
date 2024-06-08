@@ -5,3 +5,4 @@
 - 2024-06-03: add collection config
 - 2024-06-07: add batch mint support
 - 2024-06-07: add metadata generation script
+- 2024-06-08: add .env.example
