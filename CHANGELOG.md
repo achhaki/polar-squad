@@ -6,3 +6,4 @@
 - 2024-06-07: add batch mint support
 - 2024-06-07: add metadata generation script
 - 2024-06-08: add .env.example
+- 2024-06-08: add tests for the allowlist
