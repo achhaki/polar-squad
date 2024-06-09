@@ -8,3 +8,4 @@
 - 2024-06-08: add .env.example
 - 2024-06-08: add tests for the allowlist
 - 2024-06-09: update contract compiler
+- 2024-06-09: wire up wallet connect
