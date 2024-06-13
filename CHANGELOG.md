@@ -11,3 +11,4 @@
 - 2024-06-09: wire up wallet connect
 - 2024-06-12: style landing page
 - 2024-06-13: optimize tokenURI loop
+- 2024-06-13: add CI workflow
